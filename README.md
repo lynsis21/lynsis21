@@ -1,4 +1,4 @@
-# ¡Hola! 👋 Soy Shayri Lyn Sis
+# ¡Hola! 👋 Soy Shayri Lyn Sis Rodriguez 
 
 ### Desarrollador de Software | Estudiante de Ingeniería en Sistemas
 📍 Ciudad de Guatemala · 🎓 Universidad Mariano Gálvez
